@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Presentación Personal</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Custom glow effect */
+        .glow-btn:hover {
+            box-shadow: 0 0 15px rgba(59, 130, 246, 0.7);
+            /* Blue glow */
+            transform: translateY(-2px);
+        }
+
+        .glow-btn {
+            transition: all 0.3s ease;
+        }
+    </style>
+</head>
+
+<body class="bg-slate-900 text-white h-screen flex flex-col justify-center items-center font-sans">
+
+    <!-- Main Container -->
+    <div class="text-center space-y-8 p-6">
+
+        <!-- Name -->
+        <h1
+            class="text-5xl md:text-7xl font-bold tracking-tight bg-clip-text text-transparent bg-gradient-to-r from-blue-400 to-purple-500">
+            Wilmer
+        </h1>
+
+        <!-- Subtitle / Role (Optional but looks good) -->
+        <p class="text-slate-400 text-xl md:text-2xl font-light">
+            Desarrollador & Creativo
+        </p>
+
+        <!-- Buttons Container -->
+        <div class="flex flex-col md:flex-row gap-6 mt-10 justify-center">
+            <button
+                class="glow-btn px-8 py-3 bg-slate-800 border border-slate-700 rounded-full text-lg font-medium hover:bg-slate-700 hover:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2 focus:ring-offset-slate-900">
+                Proyectos
+            </button>
+            <button
+                class="glow-btn px-8 py-3 bg-slate-800 border border-slate-700 rounded-full text-lg font-medium hover:bg-slate-700 hover:border-purple-500 hover:shadow-[0_0_15px_rgba(168,85,247,0.7)] focus:outline-none focus:ring-2 focus:ring-purple-500 focus:ring-offset-2 focus:ring-offset-slate-900">
+                Contacto
+            </button>
+            <button
+                class="glow-btn px-8 py-3 bg-slate-800 border border-slate-700 rounded-full text-lg font-medium hover:bg-slate-700 hover:border-teal-500 hover:shadow-[0_0_15px_rgba(20,184,166,0.7)] focus:outline-none focus:ring-2 focus:ring-teal-500 focus:ring-offset-2 focus:ring-offset-slate-900">
+                Sobre mí
+            </button>
+        </div>
+
+    </div>
+
+</body>
+
+</html>
